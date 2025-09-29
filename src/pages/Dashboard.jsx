@@ -156,6 +156,8 @@ export default function Dashboard() {
                 editarTarea={editarTarea}
               />
             ))
+
+            
           ) : (
             <p className="text-gray-500 text-center">
               {tareas.length === 0 ? "No hay tareas aún." : "No se encontraron tareas."}
